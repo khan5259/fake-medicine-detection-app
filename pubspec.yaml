@@ -1,0 +1,65 @@
+name: fake_medicine_detection_app
+description: AI-Powered Fake Medicine Detection App - MVP for Pakistan
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.4.9
+
+  # QR and barcode scanning
+  mobile_scanner: ^5.1.0
+
+  # Local storage for guest history and offline data
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # PDF generation for verification reports
+  pdf: ^3.10.7
+  printing: ^5.11.1
+
+  # Localization (English + Urdu)
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.3
+
+  # HTTP client for API calls
+  dio: ^5.4.0
+
+  # Secure storage for sensitive data
+  flutter_secure_storage: ^9.0.0
+
+  # URL launcher for opening external links
+  url_launcher: ^6.2.1
+
+  # Image picker for future AI packaging analysis
+  image_picker: ^1.0.4
+
+  # Unique ID generation for report references
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/logo.png
+    - assets/translations/
+  fonts:
+    - family: UrduFont
+      fonts:
+        - asset: assets/fonts/UrduFont.ttf
