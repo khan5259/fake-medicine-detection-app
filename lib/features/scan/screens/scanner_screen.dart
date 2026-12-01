@@ -1,6 +1,4 @@
-import 'package:fake_medicine_detection_app/core/constants/app_constants.dart';
 import 'package:fake_medicine_detection_app/core/theme/app_theme.dart';
-import 'package:fake_medicine_detection_app/features/scan/models/scan_result_model.dart';
 import 'package:fake_medicine_detection_app/features/scan/providers/scan_provider.dart';
 import 'package:fake_medicine_detection_app/features/result/screens/scan_result_screen.dart';
 import 'package:flutter/material.dart';

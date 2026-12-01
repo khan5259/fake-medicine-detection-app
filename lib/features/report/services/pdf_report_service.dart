@@ -1,5 +1,5 @@
 import 'package:fake_medicine_detection_app/features/scan/models/scan_result_model.dart';
-import 'package:pdf/pdf.dart';
+import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
 /// PdfReportService generates downloadable PDF verification reports.
@@ -18,7 +18,7 @@ class PdfReportService {
           children: [
             pw.Text(
               'Verification Report',
-              style: pw.TextStyle(fontSize: 24, fontWeight: pw.FontWeight.bold),
+              style: const pw.TextStyle(fontSize: 24, fontWeight: pw.FontWeight.bold),
             ),
             pw.SizedBox(height: 16),
             pw.Text('Medicine: ${result.medicineName}'),
@@ -48,7 +48,7 @@ class PdfReportService {
             pw.SizedBox(height: 24),
             pw.Text(
               'This is a digital verification report, not an official government certificate.',
-              style: pw.TextStyle(fontSize: 10, fontStyle: pw.FontStyle.italic),
+              style: const pw.TextStyle(fontSize: 10, fontStyle: pw.FontStyle.italic),
             ),
           ],
         ),

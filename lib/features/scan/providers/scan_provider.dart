@@ -19,14 +19,14 @@ class ScanProvider extends StateNotifier<AsyncValue<void>> {
 
     // MVP: Curated medicine database (mock data for demonstration)
     // In production, this data comes from DRAP, manufacturers, and verified sources
-    final _medicineDatabase = {
+    final medicineDatabase = {
       'QR123456789': _createPanadolResult(),
       'QR987654321': _createAmoxicillinResult(),
       'BARCODE123456': _createPanadolResult(barcode: 'BARCODE123456'),
       'UNKNOWNQR999': ScanResultModel.unknown(code: 'UNKNOWNQR999', scanType: type),
     };
 
-    final result = _medicineDatabase[code.toUpperCase()];
+    final result = medicineDatabase[code.toUpperCase()];
 
     if (result == null) {
       return ScanResultModel.unknown(code: code, scanType: type);

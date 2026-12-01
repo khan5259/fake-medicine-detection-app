@@ -1,6 +1,5 @@
 /// App-wide constants for the Fake Medicine Detection App.
 /// These values are used across all features for consistency.
-
 class AppConstants {
   // App identity
   static const String appName = 'Fake Medicine Detection';

@@ -54,7 +54,7 @@ class _SafetyAlertsScreenState extends State<SafetyAlertsScreen> {
                           children: [
                             const Icon(Icons.warning, color: AppTheme.errorColor),
                             const SizedBox(width: 8),
-                            Expanded(
+                            const Expanded(
                               child: Text(
                                 'SAFETY ALERT',
                                 style: TextStyle(

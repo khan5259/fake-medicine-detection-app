@@ -75,7 +75,7 @@ class _LanguageSelectionScreenState extends ConsumerState<LanguageSelectionScree
                 Container(
                   width: 100,
                   height: 100,
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                     color: AppTheme.primaryColor,
                     shape: BoxShape.circle,
                   ),
@@ -100,7 +100,7 @@ class _LanguageSelectionScreenState extends ConsumerState<LanguageSelectionScree
                   isUrdu
                       ? 'براہِ کرم اپنی زبان منتخب کریں:'
                       : 'Please choose your preferred language:',
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontSize: 16,
                     color: AppTheme.textSecondary,
                   ),
@@ -146,15 +146,16 @@ class _LanguageSelectionScreenState extends ConsumerState<LanguageSelectionScree
     required Locale locale,
     required bool isSelected,
   }) {
-    return Container(
-      decoration: BoxDecoration(
-        color: AppTheme.surfaceColor,
+    return Material(
+      color: AppTheme.surfaceColor,
+      shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(
+        side: BorderSide(
           color: isSelected ? AppTheme.primaryColor : AppTheme.dividerColor,
           width: isSelected ? 2 : 1,
         ),
       ),
+      clipBehavior: Clip.antiAlias,
       child: ListTile(
         leading: Icon(icon, color: AppTheme.primaryColor),
         title: Text(

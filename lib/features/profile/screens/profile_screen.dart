@@ -18,20 +18,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
       body: ListView(
         children: [
           const SizedBox(height: 24),
-          Center(
+          const Center(
             child: Column(
               children: [
-                const CircleAvatar(
+                CircleAvatar(
                   radius: 40,
                   backgroundColor: AppTheme.primaryColor,
                   child: Icon(Icons.person, size: 40, color: Colors.white),
                 ),
-                const SizedBox(height: 12),
-                const Text(
+                SizedBox(height: 12),
+                Text(
                   'Guest User',
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                 ),
-                const SizedBox(height: 4),
+                SizedBox(height: 4),
                 Text(
                   'Guest access - history stored locally',
                   style: TextStyle(fontSize: 14, color: AppTheme.textSecondary),

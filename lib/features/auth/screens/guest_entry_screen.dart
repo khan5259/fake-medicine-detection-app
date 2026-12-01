@@ -45,7 +45,7 @@ class _GuestEntryScreenState extends ConsumerState<GuestEntryScreen> {
               Container(
                 width: 100,
                 height: 100,
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   color: AppTheme.primaryColor,
                   shape: BoxShape.circle,
                 ),
@@ -66,7 +66,7 @@ class _GuestEntryScreenState extends ConsumerState<GuestEntryScreen> {
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 16),
-              Text(
+              const Text(
                 'Verify medicines and stay safe.\nContinue as a guest or register.',
                 style: TextStyle(
                   fontSize: 16,

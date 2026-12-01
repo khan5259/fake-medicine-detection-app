@@ -53,7 +53,7 @@ class ScanResultModel {
     required this.dataSource,
     required this.lastUpdateDate,
     required this.reportReferenceNumber,
-  );
+  });
 
   /// Create a result for an unknown/unregistered medicine
   factory ScanResultModel.unknown({
